@@ -1,0 +1,262 @@
+/* =====================================================
+   PORTFOLI NAO · Escritorio Frutiger Aero (estilo Vista)
+   Cielo, burbujas, colina de hierba, cristal y brillos
+   ===================================================== */
+
+:root {
+    --azul-oscuro: #0b2a4a;
+    --azul-cristal: rgba(150, 210, 255, 0.6);
+    --borde: rgba(20, 80, 140, 0.75);
+    --seleccion: rgba(120, 190, 255, 0.55);
+    --alto-barra: 44px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* ===== Cielo con sol y burbujas (va en html para poder poner capas detrás) ===== */
+html {
+    min-height: 100%;
+    background:
+        /* burbujas */
+        radial-gradient(circle 70px at 12% 28%, rgba(255,255,255,.75) 0 8%, rgba(255,255,255,.15) 40%, rgba(255,255,255,.05) 75%, rgba(255,255,255,.65) 100%, transparent 101%),
+        radial-gradient(circle 45px at 88% 38%, rgba(255,255,255,.75) 0 8%, rgba(255,255,255,.15) 40%, rgba(255,255,255,.05) 75%, rgba(255,255,255,.65) 100%, transparent 101%),
+        radial-gradient(circle 100px at 78% 72%, rgba(255,255,255,.7) 0 8%, rgba(255,255,255,.12) 40%, rgba(255,255,255,.05) 75%, rgba(255,255,255,.6) 100%, transparent 101%),
+        radial-gradient(circle 30px at 6% 70%, rgba(255,255,255,.75) 0 8%, rgba(255,255,255,.15) 40%, rgba(255,255,255,.05) 75%, rgba(255,255,255,.65) 100%, transparent 101%),
+        radial-gradient(circle 55px at 40% 85%, rgba(255,255,255,.7) 0 8%, rgba(255,255,255,.12) 40%, rgba(255,255,255,.05) 75%, rgba(255,255,255,.6) 100%, transparent 101%),
+        /* brillo del sol */
+        radial-gradient(circle at 85% 0%, rgba(255,255,255,.95) 0, rgba(255,255,255,.35) 18%, transparent 45%),
+        /* cielo */
+        linear-gradient(#1f8fff 0%, #62c3ff 40%, #bfeeff 72%, #e4fff1 100%);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 40px 16px calc(var(--alto-barra) + 40px);
+    font-family: "Segoe UI", "Trebuchet MS", system-ui, sans-serif;
+    color: var(--azul-oscuro);
+}
+
+/* Colina de hierba al fondo */
+body::before {
+    content: "";
+    position: fixed;
+    left: -10%;
+    right: -10%;
+    bottom: var(--alto-barra);
+    height: 28vh;
+    z-index: -1;
+    background:
+        radial-gradient(ellipse 100% 100% at 30% 100%, #7be84f 0, #3fb43a 55%, transparent 56%),
+        radial-gradient(ellipse 100% 90% at 80% 100%, #5fd34a 0, #2a9a35 55%, transparent 56%);
+    pointer-events: none;
+}
+
+/* Barra de tareas de cristal con botón de inicio */
+body::after {
+    content: "";
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: var(--alto-barra);
+    z-index: 10;
+    background:
+        /* orbe de inicio */
+        radial-gradient(circle at 34px 50%, #fff 0 3px, #9cff7a 4px, #1fa23c 15px, #0b5d2a 19px, transparent 20px),
+        /* brillo superior */
+        linear-gradient(rgba(255,255,255,.45) 0 48%, rgba(255,255,255,.05) 50%),
+        linear-gradient(#2c6fb7, #0d3d78);
+    border-top: 1px solid rgba(255, 255, 255, .7);
+    box-shadow: 0 -4px 14px rgba(0, 40, 90, .35);
+}
+
+/* ===== Ventana: barra de título (.cap) ===== */
+.cap,
+.cos {
+    max-width: 880px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cap {
+    position: relative;
+    display: flex;
+    align-items: center;
+    height: 40px;
+    padding: 0 14px;
+    border: 1px solid var(--borde);
+    border-bottom: 0;
+    border-radius: 10px 10px 0 0;
+    background:
+        linear-gradient(rgba(255,255,255,.65) 0 50%, rgba(255,255,255,.08) 50%),
+        linear-gradient(#8fd0ff, #3d93e6);
+    box-shadow: 0 12px 30px rgba(0, 60, 120, .35);
+}
+
+.cap h1 {
+    margin: 0;
+    font-size: .95rem;
+    font-weight: 600;
+    letter-spacing: .06em;
+    color: var(--azul-oscuro);
+    text-shadow: 0 0 8px #fff, 0 0 3px #fff;
+}
+
+.cap h1::before {
+    content: "🌿";
+    margin-right: 8px;
+}
+
+/* Botones minimizar / maximizar / cerrar */
+.cap::after {
+    content: "–    ☐    ✕";
+    white-space: pre;
+    position: absolute;
+    top: 0;
+    right: 12px;
+    height: 24px;
+    padding: 0 12px;
+    line-height: 23px;
+    font-size: .8rem;
+    font-weight: 700;
+    color: #fff;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, .6);
+    border: 1px solid var(--borde);
+    border-top: 0;
+    border-radius: 0 0 8px 8px;
+    background:
+        linear-gradient(rgba(255,255,255,.5) 0 50%, rgba(255,255,255,0) 50%),
+        linear-gradient(90deg, #5aa5ea 0 62%, #d9442f 62% 100%);
+}
+
+/* ===== Ventana: contenido (.cos) ===== */
+.cos {
+    min-height: 420px;
+    padding: 28px 20px 36px;
+    border: 8px solid var(--azul-cristal);
+    border-top: 0;
+    border-radius: 0 0 10px 10px;
+    background: rgba(255, 255, 255, .78) padding-box;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 12px 30px rgba(0, 60, 120, .35),
+                inset 0 0 0 1px rgba(255, 255, 255, .8);
+}
+
+/* ===== Iconos del escritorio ===== */
+.web {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.web a {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    border-radius: 8px;
+}
+
+.web li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 6px;
+    min-height: 120px;
+    padding: 12px 8px;
+    list-style: none;
+    font-size: .95rem;
+    font-weight: 500;
+    text-align: center;
+    text-transform: capitalize;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    transition: background .2s, border-color .2s, box-shadow .2s, transform .2s;
+}
+
+/* Icono genérico: carpeta */
+.web li::before {
+    content: "📁";
+    display: grid;
+    place-items: center;
+    width: 64px;
+    height: 64px;
+    font-size: 2.2rem;
+    border-radius: 50%;
+    background:
+        radial-gradient(circle at 35% 25%, rgba(255,255,255,.95) 0 14%, transparent 15%),
+        linear-gradient(rgba(255,255,255,.75), rgba(190,235,255,.35));
+    border: 1px solid rgba(255, 255, 255, .9);
+    box-shadow: 0 4px 10px rgba(0, 80, 160, .3),
+                inset 0 -6px 10px rgba(80, 180, 255, .35);
+}
+
+/* Un icono distinto para cada proyecto (por orden en la lista) */
+.web a:nth-child(1)  li::before { content: "👋"; }  /* hola */
+.web a:nth-child(2)  li::before { content: "🕒"; }  /* horari */
+.web a:nth-child(3)  li::before { content: "📰"; }  /* feedly */
+.web a:nth-child(4)  li::before { content: "♟️"; }  /* dames */
+.web a:nth-child(5)  li::before { content: "🎈"; }  /* float */
+.web a:nth-child(6)  li::before { content: "⌚"; }  /* wacthmen */
+.web a:nth-child(7)  li::before { content: "📝"; }  /* weblog */
+.web a:nth-child(8)  li::before { content: "📷"; }  /* ifpagram */
+.web a:nth-child(9)  li::before { content: "🎨"; }  /* photoshop */
+.web a:nth-child(10) li::before { content: "🌸"; }  /* flor */
+.web a:nth-child(11) li::before { content: "💿"; }  /* vinyl */
+.web a:nth-child(12) li::before { content: "🎬"; }  /* pelys */
+
+/* Selección estilo Vista al pasar el ratón / teclado */
+.web a:hover li,
+.web a:focus-visible li {
+    background:
+        linear-gradient(rgba(255,255,255,.75) 0 45%, rgba(255,255,255,.15) 50%),
+        var(--seleccion);
+    border-color: rgba(40, 120, 210, .8);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .85),
+                0 4px 12px rgba(0, 90, 200, .25);
+    transform: translateY(-3px);
+}
+
+.web a:focus-visible {
+    outline: none;
+}
+
+.web a:active li {
+    transform: translateY(0) scale(.97);
+}
+
+/* ===== Móvil ===== */
+@media (max-width: 520px) {
+    body {
+        padding-top: 16px;
+    }
+
+    .web {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 4px;
+    }
+
+    .web li {
+        min-height: 100px;
+        font-size: .8rem;
+    }
+
+    .web li::before {
+        width: 52px;
+        height: 52px;
+        font-size: 1.8rem;
+    }
+
+    .cap::after {
+        padding: 0 8px;
+    }
+}
