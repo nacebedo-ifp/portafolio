@@ -1,58 +1,119 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ca">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfoli Naroa</title>
     <link rel="stylesheet" href="css/reset.css">
-    <link rel="stylesheet" href="css/style_prova.css">
+    <link rel="stylesheet" href="css/frutigeraero2.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
-    <header>
-        <h1>PORTFOLI NAO</h1>
-    </header>
-    <main>
-        <ul class="web"> 
-            <a href="AEA1_01_hola_acebedoN/">
-                <li>hola</li>
-            </a>
-            <a href="horari/">
-                <li>horari</li>
-            </a>
-            <a href="feedly/">
-                <li>feedly</li>
-            </a>
-            <a href="dames/">
-                <li>dames</li>
-            </a>
-            <a href="float/">
-                <li>float</li>
-            </a>
-            <a href="watchmen/">
-                <li>watchmen</li>
-            </a>
-            <a href="weblog/">
-                <li>weblog</li>
-            </a>
-            <a href="ifpagram/">
-                <li>ifpagram</li>
-            </a>
-            <a href="photoshop/">
-                <li>photoshop</li>
-            </a>
-            <a href="flor/">
-                <li>flor</li>
-            </a>
-            <a href="vinyl/">
-                <li>vinyl</li>
-            </a>
-            <a href="pelys/">
-                <li>pelys</li>
-            </a>
-        </ul>
-    </main>
-    <footer>
 
+    <!-- ===== Finestra de l'Explorador ===== -->
+    <div class="finestra">
+
+        <header>
+            <div class="barra-titol">
+                <h1>Portfoli Nao – Explorador</h1>
+                <div class="botons-finestra" aria-hidden="true">
+                    <span class="boto-finestra">–</span>
+                    <span class="boto-finestra">▢</span>
+                    <span class="boto-finestra tanca">✕</span>
+                </div>
+            </div>
+
+            <div class="eines" aria-hidden="true">
+                <div class="barra-menu">
+                    <span>Fitxer</span>
+                    <span>Edita</span>
+                    <span>Visualitza</span>
+                    <span>Preferits</span>
+                    <span>Eines</span>
+                    <span>Ajuda</span>
+                </div>
+                <div class="barra-adreca">
+                    <span class="nav-boto">◀</span>
+                    <span class="nav-boto gris">▶</span>
+                    <span class="etiqueta-adreca">Adreça</span>
+                    <div class="adreca">📁 C:\Portfoli\Nao\</div>
+                    <span class="boto-ves">Vés</span>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <ul class="web">
+                <li><a href="proyectos/AEA1_01_hola_acebedoN/" data-icon="👋"><span class="nom">hola</span></a></li>
+                <li><a href="proyectos/horari/" data-icon="🕒"><span class="nom">horari</span></a></li>
+                <li><a href="proyectos/feedly/" data-icon="📰"><span class="nom">feedly</span></a></li>
+                <li><a href="proyectos/dames/" data-icon="♟️"><span class="nom">dames</span></a></li>
+                <li><a href="proyectos/float/" data-icon="🎈"><span class="nom">float</span></a></li>
+                <li><a href="proyectos/watchmen/" data-icon="⌚"><span class="nom">watchmen</span></a></li>
+                <li><a href="proyectos/weblog/" data-icon="📝"><span class="nom">weblog</span></a></li>
+                <li><a href="proyectos/ifpagram/" data-icon="📷"><span class="nom">ifpagram</span></a></li>
+                <li><a href="proyectos/photoshop/" data-icon="🎨"><span class="nom">photoshop</span></a></li>
+                <li><a href="proyectos/flor/" data-icon="🌸"><span class="nom">flor</span></a></li>
+                <li><a href="proyectos/vinyl/" data-icon="💿"><span class="nom">vinyl</span></a></li>
+                <li><a href="proyectos/pelys/" data-icon="🎬"><span class="nom">pelys</span></a></li>
+            </ul>
+        </main>
+
+        <p class="barra-estat">
+            <span>12 objectes</span>
+            <span>🖥️ El meu ordinador</span>
+        </p>
+    </div>
+
+    <!-- ===== Barra de tasques ===== -->
+    <footer class="barra-tasques">
+
+        <!-- Menú Inici (els projectes els afegeix script.js) -->
+        <nav class="menu-inici" id="menu-inici" aria-label="Menú Inici" hidden>
+            <div class="mi-cap">
+                <span class="mi-avatar" aria-hidden="true">🌸</span>
+                <strong>Nao</strong>
+            </div>
+            <div class="mi-cos">
+                <ul class="mi-projectes"></ul>
+                <ul class="mi-dreta">
+                    <li><button type="button" data-accio="quant-a"><span class="mi-icona" aria-hidden="true">💬</span>Quant a</button></li>
+                    <li><button type="button" data-accio="dalt"><span class="mi-icona" aria-hidden="true">⬆️</span>Torna a dalt</button></li>
+                </ul>
+            </div>
+            <div class="mi-peu">
+                <button type="button" data-accio="apaga">Apaga</button>
+            </div>
+        </nav>
+
+        <button type="button" class="boto-inici" id="boto-inici" aria-expanded="false" aria-controls="menu-inici">inici</button>
+
+        <div class="tasques">
+            <span class="tasca">📁 Portfoli Nao</span>
+        </div>
+
+        <div class="safata">
+            <span aria-hidden="true">🔊</span>
+            <span aria-hidden="true">📶</span>
+            <time id="rellotge">--:--</time>
+        </div>
     </footer>
+
+    <!-- ===== Quadre de diàleg ===== -->
+    <dialog id="dialeg" class="dialeg" aria-labelledby="dialeg-titol">
+        <div class="barra-titol">
+            <h2 id="dialeg-titol">Quant a</h2>
+        </div>
+        <form method="dialog">
+            <div class="dialeg-cos">
+                <span class="dialeg-icona" aria-hidden="true">💬</span>
+                <p id="dialeg-text"></p>
+            </div>
+            <div class="dialeg-peu">
+                <button class="boto-xp" autofocus>D'acord</button>
+            </div>
+        </form>
+    </dialog>
+
 </body>
 </html>
