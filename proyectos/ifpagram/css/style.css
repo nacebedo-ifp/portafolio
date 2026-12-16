@@ -1,0 +1,304 @@
+body {
+    font-family: "Noto Sans", sans-serif;
+    font-size: 18px;
+}
+.cap{
+    width: 1710px;
+    height: 118px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 17.5px;
+    background: white;
+}
+.logo{
+    height: 28px;
+    width: 205px;
+    float: left;
+}
+.principal{
+    height: 28px;
+    width: 200px;
+    background-repeat: no-repeat;
+    margin: 0 auto;
+    font-size: 0;
+}
+.principal li{
+    height: 26px;
+    width: 26px;
+    margin: 1px 12px;
+    display: inline-block;
+}
+.home{
+    background-image: url(../img/ifpagram_05.jpg);
+    background-size: cover;
+    background-position: -2px;
+}
+.search{
+    background-image: url(../img/ifpagram_05.jpg);
+    background-size: cover;
+    background-position: 145px;
+}
+.reels{
+    background-image: url(../img/ifpagram_05.jpg);
+    background-size: cover;
+    background-position: 87px;
+}
+.activity{
+    background-image: url(../img/ifpagram_05.jpg);
+    background-size: cover;
+    background-position: 29px;
+}
+.stories{
+    height: 110px;
+    width: 1710px;
+    padding: 35px;
+    text-align: center;
+    margin: 0 auto;
+}
+.entrades{
+    height: 2500px;
+    width: 1710px;
+    margin: 0 auto;
+}
+.people{ 
+    width: 82px;
+    height: 110px;
+    display: inline-block;
+    margin: 0 15px;
+    opacity: 70%;
+}
+.people:hover{ 
+    opacity: 100%;
+}
+.foto{
+    height: 82px;
+    width: 82px;
+    border-radius: 50%;
+    background-size: 100%;
+    position: relative;
+}
+.foto:before{
+    content:"";
+    display:block;
+    height: 88px;
+    width: 88px;
+    position: absolute;
+    border-radius: 50%;
+    background: white;
+    top: -3px;
+    left: -3px;
+    z-index: -1;
+}
+.foto:after{
+    content:"";
+    display:block;
+    height: 94px;
+    width: 94px;
+    position: absolute;
+    border-radius: 50%;
+    background: conic-gradient(red,violet,red,pink, red);
+    top: -6px;
+    left: -6px;
+    z-index: -2;
+}
+.nom { 
+    height: 24px;
+    width: 82px;
+    text-align: center;
+    line-height: 24px;
+    margin-top: 8px;
+}
+.naroa{
+    background-image: url(../img/stories/01naroa.jpg);
+    background-position: 0px -5px;
+}
+.max{
+    background-image: url(../img/stories/08max.jpg);
+    background-position: 0px -10px;
+}
+.daniela{
+    background-image: url(../img/stories/22daniela.jpg);
+    background-position: 0px -10px;
+}
+.natalia{
+    background-image: url(../img/stories/03natalia.jpg);
+    background-position: 0px -5px;
+}
+.pedro{
+    background-image: url(../img/stories/06pedro.jpg);
+    background-position: 0px -15px;
+}
+.paula{
+    background-image: url(../img/stories/19paula.jpg);
+    background-position: 0px -5px;
+}
+.noa{
+    background-image: url(../img/stories/18noa.jpg);
+    background-position: 0px -5px;
+}
+.cristina{
+    background-image: url(../img/stories/02cristina.jpg);
+    background-position: 0px -5px;
+}
+.entrada{ 
+    height: 625px;
+    width: 535px;
+    margin: 17.5px;
+    float: left;
+}
+.imatge{
+    height: 535px;
+    width: 535px;
+}
+.e01 .imatge{
+    background: url(../img/1.jpg);
+}
+.e02 .imatge{
+    background: url(../img/2.jpg);
+}
+.e03 .imatge{
+    background: url(../img/3.jpg);
+}
+.e04 .imatge{
+    background: url(../img/4.jpg);
+}
+.e05 .imatge{
+    background: url(../img/5.jpg);
+}
+.e06 .imatge{
+    background: url(../img/6.jpg);
+}
+.e07 .imatge{
+    background: url(../img/7.jpg);
+}
+.e08 .imatge{
+    background: url(../img/8.jpg);
+}
+.e09 .imatge{
+    background: url(../img/9.jpg);
+}
+.info{ 
+    height: 60px;
+    width: 505px;
+    padding: 15px;
+}
+.esquerra{
+    height: 45px;
+    width: 50%;
+    float: left;
+}
+.dreta{
+    height: 45px;
+    width: 50%;
+    float:left;
+}
+.autor{ 
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-position: 0px -10px;
+    background-size: 100%;
+    float: left;
+}
+.nomautor{
+    font-size: 14px;
+    margin: 0px 0px 0px 55px;
+    line-height: 24px;
+    font-weight: bold;
+}
+.horapubli{
+    font-size: 8px;
+    margin: 0px 0px 0px 55px;
+    color: gray;
+}
+.e01 .autor{
+    background:url(../img/stories/01naroa.jpg);
+    background-size: cover;
+}
+.e02 .autor{
+    background:url(../img/stories/03natalia.jpg);
+    background-size: cover;
+}
+.e03 .autor{
+    background:url(../img/stories/04sanae.jpg);
+    background-size: cover;
+}
+.e04 .autor{
+    background:url(../img/stories/06pedro.jpg);
+    background-size: cover;
+}
+.e05 .autor{
+    background:url(../img/stories/08max.jpg);
+    background-size: cover;
+}
+.e06 .autor{
+    background:url(../img/stories/13karina.jpg);
+    background-size: cover;
+}
+.e07 .autor{
+    background:url(../img/stories/18noa.jpg);
+    background-size: cover;
+}
+.e08 .autor{
+    background:url(../img/stories/19paula.jpg);
+    background-size: cover;
+}
+.e09 .autor{
+    background:url(../img/stories/22daniela.jpg);
+    background-size: cover;
+}
+.menu{
+    height: 20px;
+    width: 20px;
+    text-align: center;
+    float: right;
+    line-height: 20px;
+    padding: 2px;
+    font-weight: bold;
+}
+.likes{ 
+    background:url(../img/ifpagram_05.jpg);
+    background-size: cover;
+    background-position: 27px 0px;
+    height: 20px;
+    width: 20px;
+    float: right;
+    padding: 2px;
+}
+.hits{
+    height: 20px;
+    font-size: 12px;
+    margin: 0px 5px 0px 0px;
+    text-align: right;
+    float: right;
+    line-height: 20px;
+    padding: 2px;
+}
+
+input {
+  visibility: hidden;
+}
+.likes {
+  margin: 32px 0 0 0;
+  width: 16px;
+  height: 16px;
+  background: url(https://i.etsystatic.com/36207257/r/il/a53a87/4638911741/il_1588xN.4638911741_rwfv.jpg);
+  position: relative;
+  background-size: 16px 16px;
+}
+.likes label {
+  display: block;
+  width: 16px;
+  height: 16px;
+  visibility: visible;
+  position: absolute;
+  top: 0;
+  left: 0;
+  cursor: pointer;
+  opacity: 0;
+  background: url(https://upload.wikimedia.org/wikipedia/commons/8/86/A_perfect_SVG_heart.svg);
+  background-size: 16px 16px;
+}
+.likes input:checked+label {
+  opacity: 1;
+}
