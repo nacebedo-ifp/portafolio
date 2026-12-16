@@ -1,0 +1,167 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #222;
+}
+
+header{
+    height: 50px;
+    background-color: #000000ad;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+ul{
+    display: inline-block;
+    margin: 20px 5px 5px 5px;
+    float: left;
+}
+
+li{
+    text-decoration: none;
+    color: #ccc;
+    padding: 2.5px;
+    font-size: 18px;
+    display:inline-block;
+}
+
+li:hover{
+    color: #fff;
+    text-decoration: underline 2px blue;
+}
+
+header img{
+    margin: 5px 20px 5px 20px;
+    height: 40px;
+    float: left;
+} 
+
+p{
+    float: right;
+    color: #fff;
+    margin: 30px 15px 5px 5px;
+    list-style: none;
+}
+
+h1{
+    font-size: 22px;
+    color: #fff;
+    font-weight: bold;
+    margin: 20px 0px 0px 20px;
+    clear: both;
+}
+
+h2{
+    font-size: 14px;
+    color: #ccc;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.dreta{
+    float: right;
+}
+
+h3{
+    font-size: 11px;
+    color: #ccc;
+    float: left;
+    margin-top: 10px;
+}
+
+.docu{
+    margin: 20px 0px 0px 20px;
+    float: left;
+}
+
+.docu:hover{
+    opacity: 50%;
+}
+
+.imatge{
+    width: 175px;
+    height: 260px;
+    border-radius: 5px;
+}
+
+.info{
+    width: 175px;
+}
+
+.e01 .imatge{
+    background-image: url(../img/1982Koyaanisqatsi.jpg);
+}
+.e02 .imatge{
+    background-image: url(../img/2004YTuQueSabes.jpg);
+}
+.e03 .imatge{
+    background-image: url(../img/2005Earthlings.jpg);
+}
+.e04 .imatge{
+    background-image: url(../img/2007Helvetica.jpg);
+}
+.e05 .imatge{
+    background-image: url(../img/2007Sicko.jpg);
+}
+.e06 .imatge{
+    background-image: url(../img/2008Zeitgeist2.jpg);
+}
+.e07 .imatge{
+    background-image: url(../img/2009ArtAndCopy.jpg);
+}
+.e08 .imatge{
+    background-image: url(../img/2009Home.jpg);
+}
+.e09 .imatge{
+    background-image: url(../img/2009RipARemixManifesto.jpg);
+}
+.e10 .imatge{
+    background-image: url(../img/2010ComprarTirarComprar.jpg);
+}
+.e11 .imatge{
+    background-image: url(../img/2010InsideJob.jpg);
+}
+.e12 .imatge{
+    background-image: url(../img/2011LaDoctrinaDeShock.jpg);
+}
+.e13 .imatge{
+    background-image: url(../img/2012SearchingForSugarMan.jpg);
+}
+.e14 .imatge{
+    background-image: url(../img/2012TheActOfKilling.jpg);
+}
+.e15 .imatge{
+    background-image: url(../img/2013ElEspirituDel45.jpg);
+}
+.e16 .imatge{
+    background-image: url(../img/XXXXpeli.jpg);
+}
+.e17 .imatge{
+    background-image: url(../img/XXXXserie.jpg);
+}
+.vistos{
+    -webkit-filter: grayscale(100%);
+    -moz-filter: grayscale (100%);
+    filter: grayscale(100%);
+    clear: both;
+    padding-top: 20px;
+}
+
+.documentals{
+    margin: 65px 0px 0px 0px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
